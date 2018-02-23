@@ -1,10 +1,10 @@
 # Short Name
 
-Watson Vehicle Damage Analyzer
+Watson Services with Salesforce Apps
 
 # Short Description
 
-Create a custom classifier for visual recognition using images of automobile damage.
+Use Watson Services with your Salesforce applications.
 
 # Offering Type
 
@@ -12,15 +12,15 @@ Cognitive
 
 # Introduction
 
-We'll create a Visual Recognition custom classifier to identify issues with automobiles, such as a flat tire, broken window, or vandalism, and a server that will use this classifier given an uploaded image. We'll also create a mobile app that takes a picture of an automobile problem to sent to a server for classification.
+We'll show how to use the Watson SDK for Salesforce to easily access Watson AI services inside Salesforce Applications. Using the new Watson Salesforce SDK, you will be able to write Apex applications that access services such as Conversation, Language Translator, Discovery, and more.
 
 # Author
 
-By Scott D'Angelo
+By Steve Martinelli
 
 # Code
 
-https://github.com/IBM/watson-vehicle-damage-analyzer
+https://github.com/IBM/watson-and-salesforce
 
 # Demo
 
@@ -28,53 +28,67 @@ N/A
 
 # Video
 
-https://youtu.be/rVL1HsbsdBI
+https://www.youtube.com/watch?v=MyNiHnVgZ1s
 
 # Overview
 
-In this developer code pattern, we will create a mobile app using Apache Cordova, Node.js and Watson Visual Recognition. This mobile app sends pictures of auto and motorcycle accidents and issues to be analyzed by a server app, using Watson Visual Recognition. The server application will use pictures of auto accidents and other incidents to train Watson Visual Recognition to identify various classes of issues, i.e. vandalism, broken windshield, motorcycle accidnet, or flat tire. A developer can leverage this to create their own custom Visual Recognition classifiers for their use cases.
+In this code pattern we will be using the new [Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk) by interacting with various Watson APIs in [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_intro_what_is_apex.htm), a Salesforce specific programming language. The Watson Salesforce SDK currently supports:
 
-When the reader has completed this Code Pattern, they will understand how to:
+* IBM Conversation V1
+* IBM Discovery V1
+* IBM Language Translator V2
+* IBM Natural Language Classifier V1
+* IBM Natural Language Understanding V1
+* IBM Personality Insights V3
+* IBM Speech To Text V1
+* IBM Text To Speech V1
+* IBM Tone Analyzer V3
+* IBM Visual Recognition V3
 
-Create a Node.js server that can utilize the Watson Visual Recognition service for classifying images.
-Have a server initialize a Visual Recognition custom classifier at startup.
-Create a Visual Recognition custom classifier in an application.
-Create an Android mobile application that can send pictures to a server app for classification using Visual Recognition.
+When the reader has completed this code pattern, they will understand how to:
+
+* Create a Salesforce account.
+* Install the Watson Salesforce SDK.
+* Use the Watson Salesforce SDK to make calls to Watson Visual Recognition, Watson Discovery, and Watson Tone Analyzer APIs.
+* Use the Lightning UI debugger to view the results of the APIs.
 
 # Flow
 
-![](https://github.com/IBM/watson-vehicle-damage-analyzer/raw/master/doc/source/images/architecture.png)
-1. User interacts with the mobile app and captures an image.
-2. The image on the mobile phone is passed to the server application running in the cloud.
-3. The server sends the image to Watson Visual Recognition Service for analysis.
-4. Visual Recognition service classifies the image and returns the information to the server.
+![](https://github.com/IBM/watson-and-salesforce/blob/master/images/architecture.png)
+1. User logs into the Salesforce platform and brings up the Developer Console.
+2. Write Apex code into the Developer Console using the Watson Salesforce SDK.
+3. Execute the Apex code that calls the Watson APIs.
+4. The Watson API results are returned to the Salesforce Developer Console debugger.
 
-# Included components
+## Included components
 
 * [Watson Visual Recognition](https://www.ibm.com/watson/developercloud/visual-recognition.html): Visual Recognition understands the contents of images - visual concepts tag the image, find human faces, approximate age and gender, and find similar images in a collection.
+* [IBM Watson Discovery](https://www.ibm.com/watson/developercloud/discovery.html): A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
+* [IBM Watson Tone Analyzer](https://www.ibm.com/watson/developercloud/speech-to-text.html): Uses linguistic analysis to detect communication tones in written text.
 
-# Featured technologies
+## Featured Technologies
 
-* Mobile: Systems of engagement are increasingly using mobile technology as the platform for delivery.
-* [Node.js](https://nodejs.org/): An asynchronous event driven JavaScript runtime, designed to build scalable applications
+* [Salesforce DX](https://login.salesforce.com): An integrated, end-to-end platform designed for high-performance agile development.
+* [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dev_guide.htm): A strongly typed, object-oriented programming language that allows developers to execute flow and transaction control statements on the Lightning Platform server, in conjunction with calls to the API.
 
 # Blog
 
 ## Blog Title
 
-Classify images sent from your phone app on Watson's Visual Recognition.
 
 ## Blog Author
 
-Scott D'Angelo
+
 
 ## Blog Content
 
-The implementation of Machine Learing is continuing to transform the world of artificial intelligence. One area where we've seen great impact is Visual Recognition. By using a supervised learning method, we can train a Visual Recognition classifer to identify classes of images by providing positive and negative examples, and letting the machine learning algorithms create the classifiers.
-The IBM Cloud offers a variety of cognitive tools for implementing Artificial Intelligence solutions. One of these is Visual Recognition, which offers the ability to create custom classifiers by uploading sample images. We can make use of this to implement an interesting use case for the insurance industry: creating a custom classifier for analyzing vehicle damage.
-Imagine your auto insurance company wants a mobile phone app to distribute to it's customers. The app could take a picture of some Vehicle damage, send the info to the insurance company, and recieve a classification of the damage. For a production app, more logic could be added to provide the customer with info about deductables, coverage, and next steps to take. In our Code Pattern for the Watson Vehicle Damage Analyzer we demonstrate the simple case of build a custom classifier, deploying a server to recive uploaded images and send back classification info, and building an Android phone app to take pictures and send to the server. Check it out at https://developer.ibm.com/code/patterns .
 
 # Links
 
-* [Demo on Youtube](https://youtu.be/rVL1HsbsdBI)
-* [Watson Node.js SDK](https://github.com/watson-developer-cloud/node-sdk)                             
+* [Demo on Youtube](https://www.youtube.com/watch?v=MyNiHnVgZ1sI)
+* [Blog introducing the IBM Watson SDK for Salesforce](https://developer.salesforce.com/blogs/2017/11/introducing-ibm-watson-sdk-salesforce.html)
+* [Lab about Watson Disovery with the Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk/tree/master/examples/discovery)
+* [Lab about Watson Conversation with the Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk/tree/master/examples/conversation)
+* [Useful SXFD CLI commands](http://matheusgoncalves.com/salesforce-dx-useful-cli-commands/)
+* [How to enable Dev Hub in your production Salesforce org](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm)
+                          
