@@ -16,11 +16,11 @@ We'll show how to use the Watson SDK for Salesforce to easily access Watson AI s
 
 # Author
 
-By Steve Martinelli
+By [Steve Martinelli](https://developer.ibm.com/code/community/advocates/stevemar)
 
 # Code
 
-https://github.com/IBM/watson-and-salesforce
+* https://github.com/IBM/watson-and-salesforce
 
 # Demo
 
@@ -28,7 +28,7 @@ N/A
 
 # Video
 
-https://www.youtube.com/watch?v=MyNiHnVgZ1s
+* https://www.youtube.com/watch?v=MyNiHnVgZ1s
 
 # Overview
 
@@ -54,7 +54,8 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Flow
 
-![](https://github.com/IBM/watson-and-salesforce/blob/master/images/architecture.png)
+![](https://raw.githubusercontent.com/IBM/watson-and-salesforce/master/images/architecture.png)
+
 1. User logs into the Salesforce platform and brings up the Developer Console.
 2. Write Apex code into the Developer Console using the Watson Salesforce SDK.
 3. Execute the Apex code that calls the Watson APIs.
@@ -73,15 +74,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-
-## Blog Author
-
-
-
-## Blog Content
-
+* https://developer.ibm.com/code/?p=32176&preview=1&_ppp=97a6584e56
 
 # Links
 
