@@ -1,10 +1,10 @@
 # Short Name
 
-Watson Services with Salesforce Apps
+Use Watson Services with Salesforce Apps
 
 # Short Description
 
-Use Watson Services with your Salesforce applications.
+Learn how to use Watson Services in your Salesforce applications.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-We'll show how to use the Watson SDK for Salesforce to easily access Watson AI services inside Salesforce Applications. Using the new Watson Salesforce SDK, you will be able to write Apex applications that access services such as Conversation, Language Translator, Discovery, and more.
+We'll show how to use the Watson SDK for Salesforce to easily access Watson AI services inside Salesforce applications. Using the new Watson Salesforce SDK, you will be able to write Apex applications that access services such as Conversation, Language Translator, Discovery, and more.
 
 # Author
 
@@ -31,6 +31,8 @@ N/A
 * https://www.youtube.com/watch?v=MyNiHnVgZ1s
 
 # Overview
+
+In November 2017 IBM announced the availability of the new Watson Salesforce SDK, it is just one of the many exciting things resulting from the IBM & Salesforce partnership. An SDK is an important tool in a developer's toolbox. The Watson Salesforce SDK allows Salesforce developers to integrate Watson AI into their Salesforce applications more easily than ever before. In simple terms, its a bunch of pre-packaged code that developers can use to quickly to properly access the Watson APIs. Using an SDK saves a developer immeasurable time and frustration. Integrating Watson using the Apex codebase typically requires hundreds of lines of code to be written. Using the SDK, you can accomplish the same feat with as few as five lines of code! 
 
 In this code pattern we will be using the new [Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk) by interacting with various Watson APIs in [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_intro_what_is_apex.htm), a Salesforce specific programming language. The Watson Salesforce SDK currently supports:
 
