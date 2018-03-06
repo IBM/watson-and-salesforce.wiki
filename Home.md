@@ -58,9 +58,10 @@ When the reader has completed this code pattern, they will understand how to:
 
 ![](https://raw.githubusercontent.com/IBM/watson-and-salesforce/master/images/architecture.png)
 
-1. User logs into the Salesforce platform and brings up the Developer Console and writes Apex code that uses the Watson Salesforce SDK.
-2. Execute the Apex code that calls the Watson APIs.
-3. The Watson API results are returned to the Salesforce Developer Console debugger.
+1. User logs into the Salesforce platform and brings up the Developer Console.
+2. Write Apex code into the Developer Console using the Watson Salesforce SDK.
+3. Execute the Apex code that calls the Watson APIs.
+4. The Watson API results are returned to the Salesforce Developer Console debugger.
 
 ## Included components
 
